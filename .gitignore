@@ -1,0 +1,73 @@
+# MATLAB
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.mat
+*.mexa64
+*.mexmaci64
+*.mexw64
+*.slxc
+*.mdl.r*
+*.mdlp.r*
+*.slx.r*
+*.mltbx
+*.mlappinstall
+*.mlpkginstall
+*.mlproj
+
+# MATLAB windows and figure files
+*.fig
+
+# Simulink
+slprj/
+sccprj/
+
+# Compiled MATLAB
+*.p
+codegen/
+_cache/
+
+# MATLAB Editor backup files
+.#*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (if you use Python scripts alongside MATLAB)
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# LaTeX build artifacts (since this project includes a LaTeX manuscript)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.bbl
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files too large for git
+*.csv
+*.hdf5
+*.h5
+!data/examples/*.csv
+
+# Credentials (never commit these)
+*.pem
+*.key
+config.local.json
+.env.local
